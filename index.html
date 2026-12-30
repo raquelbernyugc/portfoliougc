@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raquel de Duarte Berny | Portfólio UGC</title>
+<meta name="description" content="Portfólio de Raquel de Duarte Berny, UGC Creator em São Gabriel. Vídeos, fotos e unboxing para marcas.">
+<meta name="theme-color" content="#efece4">
+<meta property="og:title" content="Raquel de Duarte Berny | Portfólio UGC">
+<meta property="og:description" content="Vídeos UGC, fotos e unboxing para marcas.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c0392b'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-weight='700' font-size='23' text-anchor='middle' fill='white'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+
+<style>
+/* ========== CORES E FONTES (troque aqui para mudar o site todo) ========== */
+:root{
+  --papel:#efece4;
+  --papel-claro:#f8f6f0;
+  --tinta:#141210;
+  --cinza:#4d4842;
+  --vermelho:#c0392b;
+  --vermelho-escuro:#9c2b20;
+  --titulo:"Libre Baskerville",Georgia,"Times New Roman",serif;
+  --corpo:"Archivo",Arial,Helvetica,sans-serif;
+  --margem:clamp(16px,4vw,48px);
+  --respiro:clamp(56px,8vw,104px);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--tinta);font:400 1.0625rem/1.6 var(--corpo);
+  background-color:var(--papel);
+  /* textura de meio-tom do papel */
+  background-image:radial-gradient(rgba(20,18,16,.11) .8px,transparent 1.1px);
+  background-size:5px 5px;
+}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit;border-radius:0}
+button{cursor:pointer}
+[hidden]{display:none!important}
+h1,h2,h3{font-family:var(--titulo);font-weight:700;text-transform:uppercase;line-height:1.08;text-wrap:balance;overflow-wrap:break-word}
+:focus-visible{outline:3px solid var(--vermelho);outline-offset:3px}
+.escuro :focus-visible,.rodape :focus-visible,.marcas :focus-visible{outline-color:#fff}
+
+.folha{width:100%;max-width:1336px;margin-inline:auto;padding-inline:var(--margem)}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pular{position:absolute;left:12px;top:-80px;z-index:60;background:var(--tinta);color:#fff;padding:12px 18px}
+.pular:focus{top:12px}
+
+/* filete duplo que separa as seções */
+.secao{padding-block:var(--respiro);position:relative}
+.secao::before{
+  content:"";position:absolute;top:0;left:var(--margem);right:var(--margem);height:9px;
+  max-width:calc(1336px - var(--margem)*2);margin-inline:auto;
+  border-top:5px solid var(--tinta);border-bottom:1px solid var(--tinta);
+}
+.secao h2{font-size:clamp(2rem,5.4vw,4.25rem);letter-spacing:-.025em}
+.apoio{max-width:46ch;text-wrap:balance;color:var(--cinza)}
+
+/* ========== BOTÕES ========== */
+.botao{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 22px;
+  border:2px solid var(--tinta);background:transparent;color:var(--tinta);
+  font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;text-align:center;
+  transition:background-color .2s,color .2s,border-color .2s;
+}
+.botao:hover{background:var(--tinta);color:#fff}
+.botao.cheio{background:var(--vermelho);border-color:var(--vermelho);color:#fff}
+.botao.cheio:hover{background:var(--vermelho-escuro);border-color:var(--vermelho-escuro)}
+
+/* ========== CABEÇALHO DE JORNAL E MENU ========== */
+.expediente{padding-top:10px;font-size:.8125rem;font-weight:500;text-align:center}
+.expediente p{padding-bottom:9px;border-bottom:4px double var(--tinta)}
+.menu{position:sticky;top:0;z-index:40;background:var(--papel);border-bottom:1px solid var(--tinta)}
+.menu .folha{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:56px}
+.menu-nome{font:700 1.0625rem/1.2 var(--titulo);text-decoration:none;padding-block:10px}
+.menu-lista{display:flex;gap:clamp(14px,2.2vw,30px)}
+.menu-lista a{display:block;padding:12px 2px;font-size:.9375rem;font-weight:600;text-decoration:none;
+  background:linear-gradient(var(--vermelho),var(--vermelho)) left bottom 8px/0 3px no-repeat;transition:background-size .25s}
+.menu-lista a:hover{background-size:100% 3px}
+.sanduiche{display:none;width:48px;height:48px;margin-right:-10px;padding:0;border:0;background:none;place-items:center}
+.sanduiche span,.sanduiche span::before,.sanduiche span::after{display:block;width:26px;height:3px;background:var(--tinta);transition:transform .25s,background-color .15s}
+.sanduiche span{position:relative}
+.sanduiche span::before,.sanduiche span::after{content:"";position:absolute;left:0}
+.sanduiche span::before{transform:translateY(-8px)}
+.sanduiche span::after{transform:translateY(8px)}
+.sanduiche[aria-expanded=true] span{background:transparent}
+.sanduiche[aria-expanded=true] span::before{transform:rotate(45deg)}
+.sanduiche[aria-expanded=true] span::after{transform:rotate(-45deg)}
+
+/* ========== FOTOS E CAPAS ==========
+   Enquanto não existe imagem, o bloco mostra um degradê impresso em pontos de meio-tom.
+   Quando você preenche o caminho da imagem no script, a foto entra por cima do degradê,
+   já em preto e branco com contraste. */
+.foto{position:relative;overflow:hidden;background:var(--papel-claro);isolation:isolate;border:1px solid var(--tinta)}
+.foto img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.25)}
+.r45{aspect-ratio:4/5}
+.r916{aspect-ratio:9/16}
+.reticula{position:absolute;inset:0;overflow:hidden;filter:grayscale(1) contrast(14);mix-blend-mode:multiply}
+.reticula::before{content:"";position:absolute;inset:-50%;background:radial-gradient(circle,#000,#fff 72%) 0 0/6px 6px;transform:rotate(45deg)}
+.reticula::after{content:"";position:absolute;inset:0;opacity:.5;background:var(--arte)}
+.legenda{position:absolute;left:0;bottom:0;z-index:2;max-width:100%;background:var(--papel-claro);color:var(--tinta);padding:5px 10px;font-size:.8125rem;font-weight:600;line-height:1.35}
+
+.retrato{--arte:
+  radial-gradient(ellipse 13% 14% at 50% 37%,#b4b4b4 60%,transparent 100%),
+  linear-gradient(#777,#999) 50% 58%/13% 16% no-repeat,
+  radial-gradient(ellipse 23% 25% at 50% 38%,#0c0c0c 72%,transparent 100%),
+  radial-gradient(ellipse 48% 36% at 50% 100%,#333 74%,transparent 100%),
+  linear-gradient(155deg,#fff 10%,#777)}
+.retrato.lado{--arte:
+  radial-gradient(ellipse 12% 14% at 60% 36%,#bdbdbd 60%,transparent 100%),
+  linear-gradient(#777,#999) 58% 57%/12% 15% no-repeat,
+  radial-gradient(ellipse 24% 29% at 56% 39%,#111 72%,transparent 100%),
+  radial-gradient(ellipse 50% 36% at 52% 100%,#ddd 74%,transparent 100%),
+  linear-gradient(210deg,#444,#aaa 70%,#666)}
+.arte1{--arte:radial-gradient(circle at 42% 40%,#fff,#888 16%,#111 27%,transparent 28%),linear-gradient(170deg,#eee,#555)}
+.arte2{--arte:linear-gradient(115deg,#fff 0 18%,#999 40%,#111 41% 58%,#ccc 59%,#555)}
+.arte3{--arte:linear-gradient(transparent 62%,#111 62.5%,#666),radial-gradient(circle at 60% 52%,#fff 20%,#999 21%,#333 75%)}
+.arte4{--arte:repeating-radial-gradient(circle at 25% 78%,#111 0 5%,#ddd 11%,#111 17%)}
+.arte5{--arte:radial-gradient(ellipse 42% 12% at 50% 34%,#222 96%,transparent),linear-gradient(90deg,#111,#eee 45%,#333) 50% 62%/52% 48% no-repeat,linear-gradient(#ddd,#888)}
+.arte6{--arte:conic-gradient(from 210deg at 62% 38%,#fff,#222 30%,#ddd 55%,#444 80%,#fff)}
+
+/* ========== 1. CAPA ========== */
+.capa{padding-top:clamp(18px,2.4vw,30px)}
+.manchete{display:grid;grid-template-columns:1fr auto;align-items:start}
+.manchete h1{grid-area:1/1/2/3;font-size:min(9.4vw,122px);line-height:1.1;letter-spacing:-.045em}
+.manchete h1 span{display:block}
+.tarja{grid-area:1/2;margin-top:.3em;background:var(--vermelho);color:#fff;padding:.42em .7em .5em;font:700 clamp(1rem,2.5vw,2.1rem)/1.1 var(--titulo);text-transform:uppercase}
+.capa-grade{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,352px) minmax(0,.8fr);margin-block:clamp(18px,2vw,28px) 28px;border-top:1px solid var(--tinta);padding-top:18px}
+.capa-grade>*{padding-inline:clamp(16px,2vw,30px)}
+.capa-grade>*+*{border-left:1px solid var(--tinta)}
+.capa-grade>:first-child{padding-left:0}
+.capa-grade>:last-child{padding-right:0}
+.chamada{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.chamada p{font:400 clamp(1.35rem,2.35vw,2.05rem)/1.36 var(--titulo);text-wrap:pretty}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.placar{display:grid}
+.placar li{display:flex;flex-direction:column;justify-content:center;padding-block:10px}
+.placar li+li{border-top:1px solid var(--tinta)}
+.placar strong{font:700 clamp(2.1rem,3.8vw,3.3rem)/1.1 var(--titulo);letter-spacing:-.03em}
+.placar span{font-weight:500;line-height:1.35}
+.marcas{background:var(--tinta);color:var(--papel)}
+.marcas ul{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 22px;padding-block:12px}
+.marcas li{font:700 .9375rem/1.5 var(--titulo);white-space:nowrap}
+#sobre::before,#trabalhos::before{top:14px}
+
+/* ========== 2. SOBRE MIM ========== */
+.sobre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(28px,4.5vw,68px);align-items:start}
+.colunas{columns:2;column-gap:40px;column-rule:1px solid var(--tinta);margin-top:28px;hyphens:auto}
+.colunas p+p{margin-top:1em}
+.colunas p:first-child::first-letter{float:left;font:700 4.3rem/.8 var(--titulo);color:var(--vermelho);padding:8px 10px 0 0}
+.promessas{margin-top:34px;border-top:3px solid var(--tinta)}
+.promessas li{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid var(--tinta);font-weight:700}
+.promessas svg{flex:none;width:22px;height:22px;color:var(--vermelho)}
+.assinatura{display:inline-block;margin-top:30px;font:italic 400 clamp(1.5rem,2.8vw,2.2rem)/1.3 var(--titulo);transform:rotate(-2.5deg);border-bottom:2px solid var(--vermelho);padding:0 14px 6px 2px}
+
+/* ========== 3. DESTAQUES ========== */
+.escuro{background:var(--tinta);color:var(--papel)}
+.escuro::before{border-color:var(--papel);top:14px}
+.escuro .apoio{color:#cfc9bd}
+.topo-secao{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:clamp(28px,4vw,48px)}
+.destaques{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,44px)}
+.destaque{display:block;text-decoration:none;height:100%}
+.destaque .foto{border-color:var(--papel)}
+.play{position:absolute;inset:0;z-index:2;margin:auto;width:84px;height:84px;border-radius:50%;background:var(--vermelho);color:#fff;display:grid;place-items:center;transition:transform .25s}
+.play svg{width:34px;height:34px;margin-left:6px}
+.destaque:hover .play{transform:scale(1.12)}
+.destaque .numero{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px;margin-top:18px;padding-bottom:12px;border-bottom:1px solid #857e73}
+.destaque .numero strong{font:700 clamp(2.3rem,4.6vw,3.9rem)/1.15 var(--titulo);letter-spacing:-.03em}
+.destaque h3{font-size:1.1875rem;line-height:1.35;margin-top:14px}
+.destaque:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.destaque p{margin-top:6px;color:#cfc9bd}
+
+/* ========== 4. TRABALHOS ========== */
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filtros button{min-height:46px;padding:8px 18px;border:1px solid var(--tinta);background:var(--papel);font-weight:600}
+.filtros button:hover{background:var(--papel-claro);text-decoration:underline;text-underline-offset:4px}
+.filtros button[aria-pressed=true]{background:var(--tinta);color:#fff}
+.galeria{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px clamp(14px,2vw,26px)}
+.trabalho a{text-decoration:none;display:block}
+.trabalho h3{font-size:1rem;line-height:1.4;margin-top:12px}
+.trabalho p{font-size:.9375rem;color:var(--cinza);margin-top:2px}
+.trabalho.surge{animation:surge .4s ease-out}
+@keyframes surge{from{opacity:0;transform:translateY(10px)}}
+
+/* ========== 5. SERVIÇOS (página de classificados) ========== */
+.servicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--tinta);background:var(--tinta);gap:1px}
+.servicos li{background:var(--papel-claro);padding:clamp(20px,2.4vw,34px);display:grid;grid-template-columns:auto 1fr;gap:10px 16px;align-content:start;align-items:baseline}
+.servicos .num{font:700 2.2rem/1 var(--titulo);color:var(--vermelho)}
+.servicos h3{font-size:1.1875rem;line-height:1.3}
+.servicos p{grid-column:1/-1}
+.servicos li:last-child{background:var(--vermelho);color:#fff}
+.servicos li:last-child .num{color:#fff}
+
+/* ========== 6. NÚMEROS E DEPOIMENTOS ========== */
+.metricas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--tinta);margin-top:clamp(28px,4vw,44px)}
+.metricas li{padding:22px clamp(12px,2vw,28px)}
+.metricas li+li{border-left:1px solid var(--tinta)}
+.metricas li:first-child{padding-left:0}
+.metricas strong{display:block;font:700 clamp(2.6rem,6.4vw,5.4rem)/1.1 var(--titulo);letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.metricas .rotulo{font-weight:500;line-height:1.4;display:block}
+.campanhas{margin-top:clamp(36px,5vw,64px)}
+.campanhas li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,6fr);gap:6px 28px;align-items:center;padding:16px 22px;background:var(--tinta);color:var(--papel)}
+.campanhas li+li{border-top:1px solid #857e73}
+.campanhas strong{font:700 clamp(1.9rem,3.4vw,2.9rem)/1.15 var(--titulo);letter-spacing:-.03em}
+.campanhas h3{font-size:1.0625rem;line-height:1.4}
+.campanhas p{color:#dad5ca}
+.depoimentos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(36px,5vw,64px);column-gap:clamp(32px,5vw,72px)}
+.depoimentos li{padding-block:26px;border-top:1px solid var(--tinta)}
+.depoimentos blockquote{font:italic 400 1.125rem/1.65 var(--titulo)}
+.depoimentos blockquote::before{content:"\201C"}
+.depoimentos blockquote::after{content:"\201D"}
+.depoimentos figcaption{margin-top:14px;color:var(--cinza)}
+.depoimentos figcaption b{color:var(--tinta)}
+
+/* ========== 7. CONTATO (cupom de recortar) ========== */
+.contato{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:start}
+.contato .apoio{margin-top:20px}
+.canais{margin-top:32px;border-top:3px solid var(--tinta)}
+.canais a{display:flex;align-items:center;gap:16px;min-height:72px;padding:12px 0;border-bottom:1px solid var(--tinta);text-decoration:none;transition:background-color .2s,padding .2s}
+.canais a:hover{background:var(--papel-claro);padding-left:12px}
+.canais svg{flex:none;width:28px;height:28px;color:var(--vermelho)}
+.canais b{display:block;line-height:1.3}
+.canais span span{display:block;line-height:1.4;overflow-wrap:anywhere}
+.cupom{border:3px dashed var(--tinta);background:var(--papel-claro);padding:clamp(20px,3vw,38px)}
+.campo{margin-bottom:18px}
+.campo label{display:block;font-weight:700;margin-bottom:6px}
+.campo input,.campo textarea{display:block;width:100%;min-height:50px;padding:11px 14px;border:1px solid var(--tinta);background:#fff;font-size:1rem}
+.campo textarea{min-height:140px;resize:vertical}
+.campo [aria-invalid=true]{border:2px solid var(--vermelho)}
+.erro{display:block;color:var(--vermelho-escuro);font-weight:600;font-size:.9375rem;margin-top:5px}
+.erro:empty{display:none}
+form .botao{width:100%}
+.pronto:focus{outline:none}
+.pronto h3{font-size:1.5rem;line-height:1.25}
+.captura .pronto h3{padding-right:48px;overflow-wrap:anywhere}
+.pronto p{margin-block:12px 20px}
+.pronto .acoes .botao{flex:1 1 200px}
+
+/* ========== 8. RODAPÉ ========== */
+.rodape{background:var(--tinta);color:var(--papel);padding-block:36px}
+.rodape .folha{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px}
+.rodape strong{font:700 1.375rem/1.3 var(--titulo);text-transform:uppercase}
+.rodape ul{display:flex;flex-wrap:wrap;gap:4px 26px}
+.rodape li>*{display:inline-block;padding-block:10px}
+
+/* ========== CARD DE CAPTURA ========== */
+.captura{width:min(480px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:0;border:3px solid var(--tinta);background:var(--papel-claro);color:var(--tinta)}
+.captura::backdrop{background:rgba(20,18,16,.74)}
+.captura[open]{animation:surge .35s ease-out}
+.captura-dentro{padding:clamp(22px,5vw,36px)}
+.captura h2{font-size:clamp(1.5rem,5.6vw,2rem);line-height:1.18;padding-right:44px}
+.captura-dentro>div>p{margin-block:12px 20px}
+.fechar{position:absolute;top:10px;right:10px;width:46px;height:46px;border:0;background:var(--tinta);color:#fff;display:grid;place-items:center;z-index:1}
+.fechar:hover{background:var(--vermelho)}
+.fechar svg{width:20px;height:20px}
+
+/* ========== ANIMAÇÃO DE ENTRADA ========== */
+.js .entra{opacity:0;transform:translateY(20px);transition:opacity .65s ease-out,transform .65s ease-out}
+.js .entra.visivel{opacity:1;transform:none}
+
+/* ========== TABLET E CELULAR ========== */
+@media (max-width:1000px){
+  .capa-grade{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:22px}
+  .capa-grade>:nth-child(2){padding-right:0}
+  .capa-grade>.placar{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr));border-left:0;border-top:1px solid var(--tinta);padding:0}
+  .placar li{padding:14px 12px}
+  .placar li:first-child{padding-left:0}
+  .placar li+li{border-top:0;border-left:1px solid var(--tinta)}
+  .colunas{columns:1}
+  .galeria{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .servicos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .campanhas li{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+  .campanhas p{grid-column:1/-1}
+}
+/* notebook com tela baixa: a capa inteira cabe na primeira dobra */
+@media (min-width:1001px) and (max-height:840px){
+  .manchete h1{font-size:min(9.4vw,13svh,122px)}
+  .capa{padding-top:12px}
+  .capa-grade{grid-template-columns:minmax(0,1.25fr) minmax(0,clamp(220px,calc(56svh - 100px),352px)) minmax(0,.8fr);margin-block:12px 16px;padding-top:14px}
+  .chamada p{font-size:1.5rem}
+  .placar li{padding-block:4px}
+  .placar strong{font-size:2.1rem}
+}
+@media (max-width:860px){
+  .sanduiche{display:grid}
+  .menu-lista{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--papel);border-block:1px solid var(--tinta);padding:4px var(--margem) 12px;max-height:calc(100dvh - 60px);overflow:auto}
+  .menu-lista.aberto{display:flex}
+  .menu-lista li+li{border-top:1px solid rgba(20,18,16,.3)}
+  .menu-lista a{padding:14px 0;font-size:1.125rem}
+}
+@media (max-width:700px){
+  .manchete{display:block}
+  .manchete h1{font-size:min(13.2vw,92px);line-height:1.12}
+  .manchete h1 span{display:inline}
+  .tarja{display:inline-block;margin-top:14px;font-size:1.125rem}
+  .capa-grade{display:block}
+  .capa-grade>*,.capa-grade>:nth-child(2){padding-inline:0;border-left:0!important}
+  .capa-grade>.placar{display:grid;border-top:0;margin-top:10px}
+  .retrato-capa{margin-top:26px}
+  .placar strong{font-size:1.9rem}
+  .placar span{font-size:.9375rem}
+  .chamada{gap:22px}
+  .chamada .botao{flex:1 1 150px}
+  .marcas ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));text-align:center;gap:4px 10px}
+  .marcas li{white-space:normal;font-size:.875rem}
+  .sobre,.contato{grid-template-columns:minmax(0,1fr)}
+  .destaques{grid-template-columns:minmax(0,1fr);gap:48px}
+  .galeria{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .servicos{grid-template-columns:minmax(0,1fr)}
+  .metricas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .metricas li{padding:18px 14px}
+  .metricas li:nth-child(odd){border-left:0;padding-left:0}
+  .metricas li:nth-child(n+3){border-top:1px solid var(--tinta)}
+  .metricas strong{font-size:clamp(2.4rem,14vw,4.4rem)}
+  .campanhas li{grid-template-columns:minmax(0,1fr);padding:20px}
+  .depoimentos{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .entra{opacity:1;transform:none}
+}
+</style>
+</head>
+
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- CABEÇALHO DE JORNAL -->
+<header class="expediente folha">
+  <p>edição diária · ano I nº 001 · <span data-perfil="cidade">São Gabriel</span></p>
+</header>
+
+<!-- MENU FIXO -->
+<nav class="menu" aria-label="Menu principal">
+  <div class="folha">
+    <a class="menu-nome" href="#capa" data-perfil="nome">Raquel de Duarte Berny</a>
+    <button class="sanduiche" type="button" aria-expanded="false" aria-controls="menu-lista" aria-label="Abrir menu"><span></span></button>
+    <ul class="menu-lista" id="menu-lista">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#destaques">Destaques</a></li>
+      <li><a href="#trabalhos">Trabalhos</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#numeros">Números</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="conteudo">
+
+  <!-- 1. CAPA -->
+  <section class="capa" id="capa" aria-labelledby="titulo-capa">
+    <div class="folha">
+      <div class="manchete">
+        <!-- O nome grande fica em duas linhas no computador: uma em cada span -->
+        <h1 id="titulo-capa"><span>Raquel de</span> <span>Duarte Berny</span></h1>
+        <p class="tarja">Portfólio UGC</p>
+      </div>
+      <div class="capa-grade">
+        <div class="chamada">
+          <p>Crio vídeos UGC que mostram o produto da sua marca na vida real, com jeito de conversa e vontade de comprar.</p>
+          <div class="acoes">
+            <a class="botao cheio" href="#contato">Falar comigo</a>
+            <a class="botao" href="#trabalhos">Ver os trabalhos</a>
+          </div>
+        </div>
+        <div class="retrato-capa">
+          <!-- FOTO DA CAPA: para usar a foto real, preencha FOTOS.capa no começo do script -->
+          <div class="foto r45" data-foto="capa">
+            <div class="reticula retrato" role="img" aria-label="Espaço reservado para a foto da creator"></div>
+            <span class="legenda">foto da creator 4:5</span>
+          </div>
+        </div>
+        <ul class="placar" id="lista-placar" aria-label="Resumo em números"></ul>
+      </div>
+    </div>
+    <div class="marcas"><ul class="folha" id="lista-marcas" aria-label="Marcas atendidas"></ul></div>
+  </section>
+
+  <!-- 2. SOBRE MIM -->
+  <section class="secao" id="sobre" aria-labelledby="titulo-sobre">
+    <div class="folha sobre">
+      <div class="entra">
+        <!-- FOTO DO SOBRE: para usar a foto real, preencha FOTOS.sobre no começo do script -->
+        <div class="foto r45" data-foto="sobre">
+          <div class="reticula retrato lado" role="img" aria-label="Espaço reservado para a foto da creator nos bastidores"></div>
+          <span class="legenda">foto nos bastidores 4:5</span>
+        </div>
+      </div>
+      <div class="entra">
+        <h2 id="titulo-sobre">Sobre mim</h2>
+        <div class="colunas">
+          <p>Oi! Eu sou <span data-perfil="nome">Raquel de Duarte Berny</span> e crio conteúdo UGC direto de <span data-perfil="cidade">São Gabriel</span>. Gosto de mostrar produto do jeito que ele aparece no dia a dia: na bancada, na bolsa, na mesa do café, com luz de verdade e conversa de verdade.</p>
+          <p>Antes de gravar, eu quero entender quem compra de você e o que essa pessoa precisa ver para confiar. Depois eu cuido do roteiro, da gravação e da edição, e você acompanha cada etapa. Quero que a sua marca se reconheça no vídeo e que quem assiste se reconheça também.</p>
+        </div>
+        <ul class="promessas" id="lista-promessas" aria-label="Minhas promessas"></ul>
+        <p class="assinatura" data-perfil="nome">Raquel de Duarte Berny</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CONTEÚDOS DE DESTAQUE (os cards vêm da lista DESTAQUES, no script) -->
+  <section class="secao escuro" id="destaques" aria-labelledby="titulo-destaques">
+    <div class="folha">
+      <div class="topo-secao entra">
+        <h2 id="titulo-destaques">Conteúdos de destaque</h2>
+        <p class="apoio">Toque em uma capa para assistir ao vídeo.</p>
+      </div>
+      <ul class="destaques" id="lista-destaques"></ul>
+    </div>
+  </section>
+
+  <!-- 4. TRABALHOS POR NICHO (os cards vêm da lista TRABALHOS, no script) -->
+  <section class="secao" id="trabalhos" aria-labelledby="titulo-trabalhos">
+    <div class="folha">
+      <div class="topo-secao entra">
+        <h2 id="titulo-trabalhos">Trabalhos por nicho</h2>
+        <p class="apoio">Escolha um nicho para ver só o que combina com a sua marca.</p>
+      </div>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar trabalhos por nicho"></div>
+      <p class="so-leitor" id="aviso-filtro" role="status"></p>
+      <ul class="galeria entra" id="lista-trabalhos"></ul>
+    </div>
+  </section>
+
+  <!-- 5. COMO EU TE AJUDO (os itens vêm da lista SERVICOS, no script) -->
+  <section class="secao" id="servicos" aria-labelledby="titulo-servicos">
+    <div class="folha">
+      <div class="topo-secao entra">
+        <h2 id="titulo-servicos">Como eu te ajudo</h2>
+        <p class="apoio">Contrate um serviço só ou junte os que fizerem sentido para a sua campanha.</p>
+      </div>
+      <ol class="servicos entra" id="lista-servicos"></ol>
+    </div>
+  </section>
+
+  <!-- 6. NÚMEROS E DEPOIMENTOS (METRICAS, CAMPANHAS e DEPOIMENTOS, no script) -->
+  <section class="secao" id="numeros" aria-labelledby="titulo-numeros">
+    <div class="folha">
+      <h2 class="entra" id="titulo-numeros">Números e depoimentos</h2>
+      <ul class="metricas" id="lista-metricas" aria-label="Métricas"></ul>
+      <ul class="campanhas entra" id="lista-campanhas" aria-label="Resultados de campanha"></ul>
+      <ul class="depoimentos" id="lista-depoimentos" aria-label="Depoimentos"></ul>
+    </div>
+  </section>
+
+  <!-- 7. BORA CRIAR JUNTOS -->
+  <section class="secao" id="contato" aria-labelledby="titulo-contato">
+    <div class="folha contato">
+      <div class="entra">
+        <h2 id="titulo-contato">Bora criar juntos</h2>
+        <p class="apoio">Me conte qual é o produto, para quem ele é e quando você precisa do material. Se preferir, me chame direto:</p>
+        <div class="canais">
+          <a data-link="whatsapp" href="https://wa.me/5555996018083" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 21l1.6-5A9 9 0 1 1 8 19.6z"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l.6-1.7-2-1.1-1 1c-1.200-.500-2-1.300-2.400-2.400l1-1-1.100-2z"/></svg>
+            <span><b>WhatsApp</b><span data-perfil="whatsappVisivel">(55) 99601-8083</span></span>
+          </a>
+          <a data-link="email" href="mailto:raquelbernyugc@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3z"/><path d="M3 6l9 7 9-7"/></svg>
+            <span><b>E-mail</b><span data-perfil="email">raquelbernyugc@gmail.com</span></span>
+          </a>
+          <a data-link="instagram" href="https://www.instagram.com/duarteberny/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8" fill="currentColor"/></svg>
+            <span><b>Instagram</b><span data-perfil="instagram">@duarteberny</span></span>
+          </a>
+        </div>
+      </div>
+      <div class="cupom entra">
+        <form id="form-contato" novalidate>
+          <div class="campo">
+            <label for="c-nome">Nome</label>
+            <input id="c-nome" name="nome" type="text" autocomplete="name" required aria-describedby="c-nome-erro">
+            <span class="erro" id="c-nome-erro"></span>
+          </div>
+          <div class="campo">
+            <label for="c-email">E-mail</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" required aria-describedby="c-email-erro">
+            <span class="erro" id="c-email-erro"></span>
+          </div>
+          <div class="campo">
+            <label for="c-mensagem">Mensagem</label>
+            <textarea id="c-mensagem" name="mensagem" rows="5" required aria-describedby="c-mensagem-erro"></textarea>
+            <span class="erro" id="c-mensagem-erro"></span>
+          </div>
+          <button class="botao cheio" type="submit">Enviar mensagem</button>
+        </form>
+        <div class="pronto" id="pronto-contato" role="status" tabindex="-1" hidden></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 8. RODAPÉ -->
+<footer class="rodape">
+  <div class="folha">
+    <strong data-perfil="nome">Raquel de Duarte Berny</strong>
+    <ul id="lista-redes" aria-label="Minhas redes"></ul>
+    <p>© <span id="ano">2026</span></p>
+  </div>
+</footer>
+
+<!-- CARD DE CAPTURA -->
+<dialog class="captura" id="captura" aria-labelledby="titulo-captura">
+  <button class="fechar" type="button" aria-label="Fechar"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17"/></svg></button>
+  <div class="captura-dentro">
+    <div id="captura-pedido">
+      <h2 id="titulo-captura">Quer meu mídia kit completo?</h2>
+      <p>Deixe seu nome e seu e-mail para receber.</p>
+      <form id="form-captura" novalidate>
+        <div class="campo">
+          <label for="k-nome">Nome</label>
+          <input id="k-nome" name="nome" type="text" autocomplete="name" required aria-describedby="k-nome-erro">
+          <span class="erro" id="k-nome-erro"></span>
+        </div>
+        <div class="campo">
+          <label for="k-email">E-mail</label>
+          <input id="k-email" name="email" type="email" autocomplete="email" required aria-describedby="k-email-erro">
+          <span class="erro" id="k-email-erro"></span>
+        </div>
+        <button class="botao cheio" type="submit">Quero receber</button>
+      </form>
+    </div>
+    <div class="pronto" id="pronto-captura" role="status" tabindex="-1" hidden></div>
+  </div>
+</dialog>
+
+<script>
+/* =====================================================================
+   EDITE AQUI: todos os dados do site ficam nesta primeira parte.
+   Troque só o que está entre aspas e mantenha as vírgulas.
+   O que ainda falta preencher está escrito como 00, Marca 01, Cliente 01
+   ou @seuusuario: use Ctrl+F para achar.
+   ===================================================================== */
+
+/* SEUS DADOS */
+const PERFIL = {
+  nome: "Raquel de Duarte Berny",
+  cidade: "São Gabriel",
+  email: "raquelbernyugc@gmail.com",
+  instagram: "@duarteberny",
+  whatsapp: "5555996018083",             // só números: 55 do Brasil + 55 do DDD + número
+  whatsappVisivel: "(55) 99601-8083"     // como aparece na tela
+};
+
+/* SUAS FOTOS
+   1. Crie uma pasta chamada "imagens" ao lado deste arquivo e coloque as fotos nela.
+   2. Escreva o caminho aqui. Exemplo: capa: "imagens/capa.jpg"
+   Vazio ("") mostra o bloco com degradê. A foto fica em preto e branco sozinha.
+   Prefira formato 4:5 (exemplo: 1080 x 1350) e arquivos com menos de 300 KB. */
+const FOTOS = {
+  capa:  "",
+  sobre: ""
+};
+
+/* TRÊS NÚMEROS DA CAPA: troque o 00 pelos seus */
+const NUMEROS_CAPA = [
+  { numero: "+00", rotulo: "vídeos entregues" },
+  { numero: "+00", rotulo: "marcas atendidas" },
+  { numero: "+00", rotulo: "views somadas" }
+];
+
+/* MARCAS da faixa que fecha a capa */
+const MARCAS = [
+  "Marca 01", "Marca 02", "Marca 03", "Marca 04", "Marca 05", "Marca 06",
+  "Marca 07", "Marca 08", "Marca 09", "Marca 10", "Marca 11", "Marca 12"
+];
+
+/* PROMESSAS da seção Sobre mim */
+const PROMESSAS = [
+  "Roteiro aprovado antes de gravar",
+  "Uma rodada de ajuste inclusa",
+  "Entrega em até 72 horas úteis"
+];
+
+/* CONTEÚDOS DE DESTAQUE
+   video: AQUI ENTRA O LINK DO VÍDEO (reels, TikTok, YouTube ou Drive).
+          Por enquanto os três abrem o seu Instagram.
+   capa:  AQUI ENTRA A CAPA, imagem vertical 9:16. Exemplo: "imagens/destaque1.jpg"
+   numero e rotulo: exemplo: "+2,4M" e "views no reels" */
+const DESTAQUES = [
+  { video: "https://www.instagram.com/duarteberny/", capa: "",
+    numero: "+00", rotulo: "views no reels",
+    titulo: "Título do vídeo 01", contexto: "Conte em uma linha o que a Marca 01 precisava." },
+  { video: "https://www.instagram.com/duarteberny/", capa: "",
+    numero: "+00", rotulo: "views no reels",
+    titulo: "Título do vídeo 02", contexto: "Conte em uma linha o que a Marca 02 precisava." },
+  { video: "https://www.instagram.com/duarteberny/", capa: "",
+    numero: "+00", rotulo: "views no reels",
+    titulo: "Título do vídeo 03", contexto: "Conte em uma linha o que a Marca 03 precisava." }
+];
+
+/* TRABALHOS POR NICHO
+   Os botões de filtro nascem sozinhos a partir do campo nicho:
+   escreveu um nicho novo, apareceu um botão novo.
+   capa: imagem 4:5. Exemplo: "imagens/trabalho1.jpg"
+   link: opcional, abre o trabalho em outra aba. */
+const TRABALHOS = [
+  { nicho: "Beleza",      titulo: "Título do trabalho 01", marca: "Marca 01", capa: "", link: "" },
+  { nicho: "Moda",        titulo: "Título do trabalho 02", marca: "Marca 02", capa: "", link: "" },
+  { nicho: "Casa",        titulo: "Título do trabalho 03", marca: "Marca 03", capa: "", link: "" },
+  { nicho: "Gastronomia", titulo: "Título do trabalho 04", marca: "Marca 04", capa: "", link: "" },
+  { nicho: "Casa",        titulo: "Título do trabalho 05", marca: "Marca 05", capa: "", link: "" },
+  { nicho: "Gastronomia", titulo: "Título do trabalho 06", marca: "Marca 06", capa: "", link: "" },
+  { nicho: "Beleza",      titulo: "Título do trabalho 07", marca: "Marca 07", capa: "", link: "" },
+  { nicho: "Moda",        titulo: "Título do trabalho 08", marca: "Marca 08", capa: "", link: "" }
+];
+
+/* SERVIÇOS: a numeração é automática */
+const SERVICOS = [
+  { titulo: "Vídeo UGC", descricao: "Vídeo vertical com roteiro, gravação e edição, mostrando o produto em uso de verdade." },
+  { titulo: "Corte para anúncio", descricao: "Versões curtas do vídeo, com aberturas diferentes para você testar nas campanhas." },
+  { titulo: "Fotos do produto", descricao: "Fotos do produto em cenário real, prontas para o feed, a loja e os anúncios." },
+  { titulo: "Unboxing", descricao: "A abertura da embalagem com os detalhes, a textura e a primeira impressão do produto." },
+  { titulo: "Publicação no meu perfil", descricao: "O conteúdo também sai no meu Instagram, com a sua marca identificada." },
+  { titulo: "Pacote mensal", descricao: "Vídeos novos todo mês, com calendário combinado, para a sua marca não ficar sem conteúdo." }
+];
+
+/* MÉTRICAS com contador animado
+   valor: número sem aspas e sem ponto de milhar. Exemplo: 120 ou 2.4
+   Enquanto estiver null, aparece 00.
+   prefixo e sufixo: o que vem antes e depois. Exemplo: "+" e "M" */
+const METRICAS = [
+  { valor: null, prefixo: "+", sufixo: "",  rotulo: "vídeos entregues" },
+  { valor: null, prefixo: "+", sufixo: "",  rotulo: "marcas atendidas" },
+  { valor: null, prefixo: "+", sufixo: "",  rotulo: "views somadas" },
+  { valor: 72,   prefixo: "",  sufixo: "h", rotulo: "úteis, no máximo, para entregar" }
+];
+
+/* RESULTADOS DE CAMPANHA */
+const CAMPANHAS = [
+  { numero: "+00%", titulo: "Campanha da Marca 01", texto: "Escreva aqui o que esse número mede e em quanto tempo ele aconteceu." },
+  { numero: "+00%", titulo: "Campanha da Marca 02", texto: "Escreva aqui o que esse número mede e em quanto tempo ele aconteceu." },
+  { numero: "+00%", titulo: "Campanha da Marca 03", texto: "Escreva aqui o que esse número mede e em quanto tempo ele aconteceu." }
+];
+
+/* DEPOIMENTOS: cole a frase real de cada cliente */
+const DEPOIMENTOS = [
+  { texto: "Cole aqui o depoimento do Cliente 01, em duas ou três frases.", nome: "Cliente 01", empresa: "Marca 01" },
+  { texto: "Cole aqui o depoimento do Cliente 02, em duas ou três frases.", nome: "Cliente 02", empresa: "Marca 02" },
+  { texto: "Cole aqui o depoimento do Cliente 03, em duas ou três frases.", nome: "Cliente 03", empresa: "Marca 03" },
+  { texto: "Cole aqui o depoimento do Cliente 04, em duas ou três frases.", nome: "Cliente 04", empresa: "Marca 04" }
+];
+
+/* REDES do rodapé: sem link, aparece só o texto */
+const REDES = [
+  { nome: "Instagram", usuario: "@duarteberny", link: "https://www.instagram.com/duarteberny/" },
+  { nome: "TikTok",    usuario: "@seuusuario",  link: "" }
+];
+
+/* PARA ONDE VÃO OS FORMULÁRIOS
+   O GitHub Pages não recebe formulários sozinho. Com o campo vazio, a confirmação
+   mostra botões que abrem o WhatsApp ou o e-mail com a mensagem já escrita.
+   Para receber direto no e-mail, crie um formulário em um serviço como o Formspree
+   e cole o endereço aqui. */
+const ENDERECO_FORMULARIO = "";
+
+/* Tempo até o card do mídia kit aparecer, em segundos */
+const SEGUNDOS_CAPTURA = 7;
+
+/* =====================================================================
+   DAQUI PARA BAIXO É O FUNCIONAMENTO DO SITE. Não precisa mexer.
+   ===================================================================== */
+const $ = s => document.querySelector(s);
+const $$ = s => document.querySelectorAll(s);
+const esc = t => String(t).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+const poucoMovimento = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const montar = (id, lista, molde) => { $(id).innerHTML = lista.map(molde).join(""); };
+
+/* Se a imagem não carregar, ela sai e o degradê continua no lugar */
+document.addEventListener("error", e => { if (e.target.matches?.(".foto img")) e.target.remove(); }, true);
+
+/* Dados do perfil */
+$$("[data-perfil]").forEach(el => { el.textContent = PERFIL[el.dataset.perfil]; });
+const linkZap = texto => `https://wa.me/${PERFIL.whatsapp}?text=${encodeURIComponent(texto)}`;
+const linkEmail = (assunto, texto) => `mailto:${PERFIL.email}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(texto)}`;
+$("[data-link=whatsapp]").href = linkZap("Oi! Vi o seu portfólio e quero conversar sobre um conteúdo para a minha marca.");
+$("[data-link=email]").href = "mailto:" + PERFIL.email;
+$("[data-link=instagram]").href = `https://www.instagram.com/${PERFIL.instagram.replace("@", "")}/`;
+$("#ano").textContent = new Date().getFullYear();
+
+/* Fotos da capa e do sobre */
+$$("[data-foto]").forEach(el => {
+  const caminho = FOTOS[el.dataset.foto];
+  if (!caminho) return;
+  const img = new Image();
+  img.alt = "Foto de " + PERFIL.nome;
+  img.onload = () => { el.querySelector(".reticula").remove(); el.querySelector(".legenda").remove(); };
+  img.src = caminho;
+  el.append(img);
+});
+
+/* Bloco de imagem: degradê com legenda ou capa real */
+const bloco = (classe, i, capa, alt, legenda) => `
+  <div class="foto ${classe}">
+    <div class="reticula arte${i % 6 + 1}" aria-hidden="true"></div>
+    ${capa ? `<img src="${esc(capa)}" alt="${esc(alt)}" loading="lazy" decoding="async">` : `<span class="legenda">${legenda}</span>`}`;
+
+/* Listas */
+montar("#lista-placar", NUMEROS_CAPA, n => `<li><strong>${esc(n.numero)}</strong><span>${esc(n.rotulo)}</span></li>`);
+montar("#lista-marcas", MARCAS, m => `<li>${esc(m)}</li>`);
+montar("#lista-promessas", PROMESSAS, p => `<li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="M2 12l6 6L20 4"/></svg>${esc(p)}</li>`);
+montar("#lista-destaques", DESTAQUES, (d, i) => `
+  <li class="entra"><a class="destaque" href="${esc(d.video)}" target="_blank" rel="noopener">
+    ${bloco("r916", i + 2, d.capa, "Capa do vídeo " + d.titulo, "capa do vídeo 9:16")}
+      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 2l18 10L4 22z"/></svg></span>
+    </div>
+    <div class="numero"><strong>${esc(d.numero)}</strong><span>${esc(d.rotulo)}</span></div>
+    <h3>${esc(d.titulo)}</h3>
+    <p>${esc(d.contexto)}</p>
+    <span class="so-leitor">Assistir ao vídeo, abre em outra aba</span>
+  </a></li>`);
+montar("#lista-trabalhos", TRABALHOS, (t, i) => {
+  const dentro = `${bloco("r45", i, t.capa, "Trabalho " + t.titulo + " para " + t.marca, "capa do trabalho 4:5")}</div>
+    <h3>${esc(t.titulo)}</h3><p>${esc(t.nicho)}, ${esc(t.marca)}</p>`;
+  return `<li class="trabalho">${t.link ? `<a href="${esc(t.link)}" target="_blank" rel="noopener">${dentro}</a>` : dentro}</li>`;
+});
+montar("#lista-servicos", SERVICOS, (s, i) => `<li><span class="num" aria-hidden="true">${i + 1}</span><h3>${esc(s.titulo)}</h3><p>${esc(s.descricao)}</p></li>`);
+const formatar = (m, v) => m.prefixo + v.toLocaleString("pt-BR") + m.sufixo;
+const textoFinal = m => m.valor === null ? m.prefixo + "00" + m.sufixo : formatar(m, m.valor);
+montar("#lista-metricas", METRICAS, m => `<li><strong><span class="so-leitor">${esc(textoFinal(m))}</span><span class="conta" aria-hidden="true">${esc(textoFinal(m))}</span></strong><span class="rotulo">${esc(m.rotulo)}</span></li>`);
+montar("#lista-campanhas", CAMPANHAS, c => `<li><strong>${esc(c.numero)}</strong><h3>${esc(c.titulo)}</h3><p>${esc(c.texto)}</p></li>`);
+montar("#lista-depoimentos", DEPOIMENTOS, d => `<li class="entra"><figure><blockquote>${esc(d.texto)}</blockquote><figcaption><b>${esc(d.nome)}</b>, ${esc(d.empresa)}</figcaption></figure></li>`);
+montar("#lista-redes", REDES, r => `<li>${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.nome)} ${esc(r.usuario)}</a>` : `<span>${esc(r.nome)} ${esc(r.usuario)}</span>`}</li>`);
+
+/* Filtro por nicho */
+const nichos = ["Todos", ...new Set(TRABALHOS.map(t => t.nicho))];
+montar("#filtros", nichos, (n, i) => `<button type="button" aria-pressed="${i === 0}">${esc(n)}</button>`);
+const botoesFiltro = [...$("#filtros").children];
+const cardsTrabalho = [...$("#lista-trabalhos").children];
+botoesFiltro.forEach((botao, i) => botao.addEventListener("click", () => {
+  botoesFiltro.forEach(b => b.setAttribute("aria-pressed", b === botao));
+  let total = 0;
+  cardsTrabalho.forEach((card, j) => {
+    const mostra = i === 0 || TRABALHOS[j].nicho === nichos[i];
+    card.hidden = !mostra;
+    card.classList.remove("surge");
+    if (mostra) { total++; void card.offsetWidth; card.classList.add("surge"); }
+  });
+  $("#aviso-filtro").textContent = `${nichos[i]}: ${total} ${total === 1 ? "trabalho" : "trabalhos"}`;
+}));
+
+/* Menu do celular */
+const botaoMenu = $(".sanduiche"), listaMenu = $("#menu-lista");
+const abrirMenu = aberto => {
+  botaoMenu.setAttribute("aria-expanded", aberto);
+  botaoMenu.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+  listaMenu.classList.toggle("aberto", aberto);
+};
+const menuAberto = () => botaoMenu.getAttribute("aria-expanded") === "true";
+botaoMenu.addEventListener("click", () => abrirMenu(!menuAberto()));
+listaMenu.addEventListener("click", e => { if (e.target.closest("a")) abrirMenu(false); });
+document.addEventListener("click", e => { if (menuAberto() && !e.target.closest(".menu")) abrirMenu(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && menuAberto()) { abrirMenu(false); botaoMenu.focus(); } });
+
+/* Contador */
+const contar = (el, m) => {
+  const inicio = performance.now(), duracao = 1500;
+  const casas = m.valor === null ? 0 : (String(m.valor).split(".")[1] || "").length;
+  const passo = agora => {
+    const p = Math.min((agora - inicio) / duracao, 1), suave = 1 - Math.pow(1 - p, 3);
+    if (p === 1) { el.textContent = textoFinal(m); return; }
+    /* sem valor definido, os dígitos giram e param em 00 */
+    el.textContent = m.valor === null
+      ? m.prefixo + String(Math.floor((1 - suave) * 99)).padStart(2, "0") + m.sufixo
+      : formatar(m, Number((m.valor * suave).toFixed(casas)));
+    requestAnimationFrame(passo);
+  };
+  requestAnimationFrame(passo);
+};
+
+/* Entrada suave ao rolar e disparo dos contadores */
+const contadores = [...$$(".conta")];
+if (poucoMovimento || !("IntersectionObserver" in window)) {
+  $$(".entra").forEach(el => el.classList.add("visivel"));
+} else {
+  const olheiro = new IntersectionObserver(itens => itens.forEach(({ isIntersecting, target }) => {
+    if (!isIntersecting) return;
+    olheiro.unobserve(target);
+    const i = contadores.indexOf(target);
+    if (i >= 0) contar(target, METRICAS[i]); else target.classList.add("visivel");
+  }), { rootMargin: "0px 0px -8% 0px" });
+  $$(".entra").forEach(el => olheiro.observe(el));
+  contadores.forEach(el => olheiro.observe(el));
+}
+
+/* Formulários */
+const validar = form => {
+  let primeiro = null;
+  form.querySelectorAll("[required]").forEach(campo => {
+    const valor = campo.value.trim();
+    let erro = "";
+    if (!valor) erro = { nome: "Escreva o seu nome.", email: "Escreva o seu e-mail.", mensagem: "Escreva a sua mensagem." }[campo.name];
+    else if (campo.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(valor)) erro = "Confira o e-mail. Exemplo: nome@email.com";
+    document.getElementById(campo.id + "-erro").textContent = erro;
+    campo.setAttribute("aria-invalid", !!erro);
+    if (erro && !primeiro) primeiro = campo;
+  });
+  primeiro?.focus();
+  return !primeiro;
+};
+
+const ligarFormulario = ({ form, esconder, pronto, assunto, escrever, sucesso, falta }) => {
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (!validar(form)) return;
+    const dados = Object.fromEntries([...new FormData(form)].map(([k, v]) => [k, v.trim()]));
+    const texto = escrever(dados), botao = form.querySelector("[type=submit]");
+    let enviado = false;
+    if (ENDERECO_FORMULARIO) {
+      botao.disabled = true;
+      try {
+        const r = await fetch(ENDERECO_FORMULARIO, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ assunto, ...dados })
+        });
+        enviado = r.ok;
+      } catch { /* sem conexão: a confirmação oferece WhatsApp e e-mail */ }
+      botao.disabled = false;
+    }
+    pronto.innerHTML = enviado
+      ? `<h3>Recebi, ${esc(dados.nome)}!</h3><p>${sucesso}</p>`
+      : `<h3>Tudo pronto, ${esc(dados.nome)}!</h3><p>${falta}</p>
+         <div class="acoes">
+           <a class="botao cheio" href="${esc(linkZap(texto))}" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+           <a class="botao" href="${esc(linkEmail(assunto, texto))}">Enviar por e-mail</a>
+         </div>`;
+    esconder.hidden = true;
+    pronto.hidden = false;
+    pronto.focus();
+  });
+  form.addEventListener("input", ({ target }) => {
+    if (target.getAttribute("aria-invalid") !== "true") return;
+    target.setAttribute("aria-invalid", "false");
+    document.getElementById(target.id + "-erro").textContent = "";
+  });
+};
+
+ligarFormulario({
+  form: $("#form-contato"), esconder: $("#form-contato"), pronto: $("#pronto-contato"),
+  assunto: "Contato pelo portfólio",
+  escrever: d => `Oi! Meu nome é ${d.nome} (${d.email}).\n\n${d.mensagem}`,
+  sucesso: "Sua mensagem chegou e eu respondo no seu e-mail.",
+  falta: "Sua mensagem já está escrita. Escolha por onde ela chega até mim:"
+});
+ligarFormulario({
+  form: $("#form-captura"), esconder: $("#captura-pedido"), pronto: $("#pronto-captura"),
+  assunto: "Quero o mídia kit",
+  escrever: d => `Oi! Meu nome é ${d.nome} e quero receber o seu mídia kit completo no e-mail ${d.email}.`,
+  sucesso: "O mídia kit vai para o seu e-mail.",
+  falta: "Seu pedido já está escrito. Escolha por onde ele chega até mim:"
+});
+
+/* Card de captura: uma vez por visita */
+const captura = $("#captura");
+const jaViu = () => { try { return sessionStorage.getItem("midiaKitVisto") === "1"; } catch { return false; } };
+const mostrarCaptura = () => {
+  /* não interrompe quem está preenchendo o contato ou com o menu aberto */
+  if (menuAberto() || document.activeElement?.closest("#form-contato")) { setTimeout(mostrarCaptura, 4000); return; }
+  try { sessionStorage.setItem("midiaKitVisto", "1"); } catch { /* navegação restrita */ }
+  captura.showModal();
+};
+if (!jaViu() && captura.showModal) setTimeout(mostrarCaptura, SEGUNDOS_CAPTURA * 1000);
+$(".fechar").addEventListener("click", () => captura.close());
+/* fecha só quando o clique começa e termina no fundo escuro */
+let comecouNoFundo = false;
+captura.addEventListener("pointerdown", e => { comecouNoFundo = e.target === captura; });
+captura.addEventListener("click", e => { if (e.target === captura && comecouNoFundo) captura.close(); });
+</script>
+</body>
+</html>
